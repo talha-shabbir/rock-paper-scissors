@@ -1,4 +1,7 @@
 
+let humanScore = 0;
+let computerScore = 0;
+
 function getComputerChoice() {
     let options = ["ROCK", "PAPER", "SCISSORS"];
     let randomIndex = Math.floor(Math.random() * options.length)
