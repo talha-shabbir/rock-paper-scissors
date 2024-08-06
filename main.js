@@ -1,6 +1,6 @@
 
 function getComputerChoice() {
-    let options = ["rock", "paper", "scissors"];
+    let options = ["ROCK", "PAPER", "SCISSORS"];
     let randomIndex = Math.floor(Math.random() * options.length)
 
     let choice = options [randomIndex]
@@ -9,3 +9,16 @@ function getComputerChoice() {
 }
 
 getComputerChoice();
+getHumanChoice();
+function getHumanChoice() {
+    let choice = prompt("Rock, Paper or Scissors ?")
+    choice = choice.toUpperCase() ;
+
+    if (choice !== "ROCK" && choice !== "PAPER" && choice !== "SCISSORS" ) {
+        alert("Invalid Choice. Enter Again.")
+        return getHumanChoice() 
+    }
+    console.log (choice) ;
+    
+}
+
