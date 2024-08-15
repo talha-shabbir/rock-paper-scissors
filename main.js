@@ -10,22 +10,22 @@ function getComputerChoice() {
     return choice;
 }
 
-function getHumanChoice() {
-    let choice = prompt("Rock, Paper or Scissors ?")
-    choice = choice.toUpperCase() ;
+// function getHumanChoice() {
+//     let choice = prompt("Rock, Paper or Scissors ?")
+//     choice = choice.toUpperCase() ;
 
-    if (choice !== "ROCK" && choice !== "PAPER" && choice !== "SCISSORS" ) {
-        alert("Invalid Choice. Enter Again.")
-        return getHumanChoice() 
-    }
-    console.log ("You chose", choice)
-   return choice ;
-}
-
-
+//     if (choice !== "ROCK" && choice !== "PAPER" && choice !== "SCISSORS" ) {
+//         alert("Invalid Choice. Enter Again.")
+//         return getHumanChoice() 
+//     }
+//     console.log ("You chose", choice)
+//    return choice ;
+// }
 
 
-function playGame() {
+
+
+// function playGame() {
 
     let humanScore = 0;
     let computerScore = 0;
@@ -60,11 +60,11 @@ function playGame() {
         }
     }
 
-    for (let i = 1; i <= 5; i++) {
-        const humanSelection = getHumanChoice();
-        const computerSelection = getComputerChoice();
-        playRound(humanSelection, computerSelection);
-    }
+    // for (let i = 1; i <= 5; i++) {
+    //     const humanSelection = getHumanChoice();
+    //     const computerSelection = getComputerChoice();
+    //     playRound(humanSelection, computerSelection);
+    // }
     
     console.log(`Final Scores - Human: ${humanScore}, Computer: ${computerScore}`);
 
@@ -77,6 +77,21 @@ function playGame() {
     else {
         console.log ( "You Lost! The Computer is the winner")
     }
+// }
+
+function clickButton(event) {
+    const humanSelection = event.toUpperCase ;
+    const computerSelection = getComputerChoice() ;
+
+    
 }
 
-playGame() ;
+const rock = document.getElementById('rock')
+const paper = document.getElementById('paper')
+const scissors = document.getElementById('scissors')
+
+rock.addEventListener('click', clickButton)
+paper.addEventListener('click', clickButton)
+scissors.addEventListener('click', clickButton)
+
+playRound() ;
