@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'my-font';
+    src: url(/fonts/DominoBrick-aYy39.ttf);
+
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+body {
+    font-family: my-font;
+}
